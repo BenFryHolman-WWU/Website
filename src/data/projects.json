@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Job Search Assistant",
+    "date": "2026-04",
+    "description": "A local-first job search tracker I built while actively applying. Tracks applications, job board visits, contacts, documents, and notes in a local SQLite database. Includes daily and weekly goals with streak tracking and CSV import/export.",
+    "tags": ["Python", "FastAPI", "SQLite", "JavaScript"],
+    "github": "https://github.com/BenFryHolman-WWU/New-Grad-Application-Assistant",
+    "demo": null,
+    "demoLabel": null,
+    "badge": null,
+    "jar": false,
+    "fullWidth": false
+  },
+  {
+    "title": "Classic Games",
+    "date": "2025-04",
+    "description": "A collection of browser-based classic games: Tic-Tac-Toe, Hangman, Connect-4, Snake, and Minesweeper. Built with React.",
+    "tags": ["React", "JavaScript"],
+    "github": null,
+    "demo": "/games",
+    "demoLabel": "Play Now",
+    "badge": null,
+    "jar": false,
+    "fullWidth": false
+  },
+  {
+    "title": "Senior Capstone: GUI for Building Simulation and HVAC Control",
+    "date": "2025-09",
+    "description": "Building a drag-and-drop interface for configuring and simulating building systems as part of my senior capstone. Includes save/load functionality and real-time visualization.",
+    "tags": ["Python", "PyQt6", "Matplotlib", "PyQtGraph"],
+    "github": "https://github.com/BenFryHolman-WWU/PyTorch-Buildings-GUI",
+    "demo": null,
+    "demoLabel": null,
+    "badge": "In Progress",
+    "jar": false,
+    "fullWidth": false
+  },
+  {
+    "title": "The Olympics: A Game of Numbers",
+    "date": "2025-01",
+    "description": "Merged Olympic and Gapminder datasets across 124 countries and used machine learning to predict medal counts. Random Forest came out on top with R2 of 0.733.",
+    "tags": ["Python", "Pandas", "scikit-learn", "Machine Learning"],
+    "github": null,
+    "demo": "/final_report.pdf",
+    "demoLabel": "Final Report",
+    "badge": null,
+    "jar": false,
+    "fullWidth": false
+  },
+  {
+    "title": "Prize Wheel Winner Selection Tool",
+    "date": "2024-06",
+    "description": "Built a Java prize wheel app for the WWU Student Business Office. Worked directly with the client to meet their specs and wrote documentation so they could keep it running.",
+    "tags": ["Java", "OOP"],
+    "github": null,
+    "demo": null,
+    "demoLabel": null,
+    "badge": null,
+    "jar": true,
+    "fullWidth": false
+  }
+]

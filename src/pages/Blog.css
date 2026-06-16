@@ -1,0 +1,127 @@
+.blog-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.blog-post-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+/* Title row */
+.blog-post-header {
+  padding: 18px 20px 10px;
+}
+
+.blog-post-card h2 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--blue-dark);
+  margin: 0 0 6px;
+}
+
+.blog-post-meta {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* Abstract — always visible */
+.blog-post-abstract {
+  padding: 0 20px 16px;
+}
+
+.blog-post-abstract p {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* Footer with toggle */
+.blog-post-footer {
+  border-top: 1px solid var(--border);
+  padding: 10px 20px;
+}
+
+.blog-details-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--blue-primary);
+  padding: 2px 0;
+  font-family: var(--font);
+}
+
+.blog-details-btn:hover {
+  color: var(--blue-accent);
+}
+
+.blog-chevron {
+  display: flex;
+  align-items: center;
+  transition: transform 0.2s;
+}
+
+.blog-chevron-open {
+  transform: rotate(180deg);
+}
+
+.blog-details-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 10px;
+}
+
+.blog-post-body {
+  padding-top: 10px;
+}
+
+.blog-post-body p {
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: var(--text-muted);
+  line-height: 1.7;
+  margin: 0;
+}
+
+.blog-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.blog-read-more {
+  display: inline-block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--blue-primary);
+  text-decoration: none;
+}
+
+.blog-read-more:hover {
+  text-decoration: underline;
+}
+
+.blog-empty {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  background: #f8fafc;
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+  padding: 40px 24px;
+  text-align: center;
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "title": "I Made an App to Track My Job Search",
+    "date": "2026-04-22",
+    "readTime": "1 min read",
+    "excerpt": "I got tired of tracking applications in a spreadsheet pretty fast, so I built something. Local, no cloud, no login.",
+    "body": "Tracking job applications in a Google Sheet works fine for about two weeks. Then you have forty rows and a growing sense of dread every time you open it.\n\nI hit that wall and decided building something would be more useful than whatever else I was avoiding.\n\nIt is a local web app: FastAPI backend, plain JavaScript frontend, SQLite database. No accounts, no cloud, nothing going anywhere. Just run it and it opens in the browser.\n\nIt covers the basics. Application tracking with status filters, job boards with visit tracking, goals and streaks, document storage, and a couple of autosaving note pads.\n\nThe streak system is what I actually open it for every morning. You set daily targets and it tracks how many days in a row you hit them. Sounds a little gamified, but it keeps me honest.",
+    "tags": ["Projects", "Python"]
+  },
+  {
+    "title": "First Post",
+    "date": "2026-03-26",
+    "readTime": "1 min read",
+    "excerpt": "This is my first blog post. I just launched this website and I am pretty excited about it.",
+    "body": "I have been wanting to put a personal site together for a while and finally got around to it. I am planning to use this space to share my thoughts on whatever is going on, whether that is something I am working on, sports, or just life in general. Looking forward to updating this over the next few months.",
+    "tags": ["Personal"]
+  }
+]
